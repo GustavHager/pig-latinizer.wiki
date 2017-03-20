@@ -1,0 +1,1 @@
+The other groups code crashes when provided with only a single letter, this is a bit non-robust. The implementation is somewhat sparse, it does not handle capital letters or punctuation correctly. We submitted a pull request for one of the missing cases.
