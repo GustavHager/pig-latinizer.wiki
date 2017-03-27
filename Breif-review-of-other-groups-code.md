@@ -1,1 +1,3 @@
 The other groups code crashes when provided with only a single letter, this is a bit non-robust. The implementation is somewhat sparse, it does not handle capital letters or punctuation correctly. We submitted a pull request for one of the missing cases.
+
+The code is generally well structured, however failing to do so for such a trivial project is probably harder than it is to structure it well by misstake. The structure makes it convenient to do unit testing, however there is really only one module so again this would be hard to miss.
