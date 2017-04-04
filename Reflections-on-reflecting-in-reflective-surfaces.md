@@ -23,3 +23,7 @@ I believe the code is well structured but it lacks a coding convention on parame
 # Iteration 4
 
 Travis integration was not easy, but not completely trivial due to travis running some really old machines (ubuntu 12.04) while our project uses modern c++.
+
+If a code review of another groups project is to be useful for both parties, it is essential that groups are in synch. This is really hard to accomplish in reality if you are not working full time on this. In our group we had paper deadlines and conference attendance the designated code review week in this course. Hence, suggested improvements from the code review got outdated.
+
+Overall, we might have focused a bit too much on cool features for the translator than on the tool chain. 
