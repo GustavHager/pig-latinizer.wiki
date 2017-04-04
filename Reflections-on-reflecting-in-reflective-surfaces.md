@@ -17,6 +17,9 @@ Bertil: We assigned the various issues raised between us. We did some work sitti
 
 Our code is well organized and nicely structured. Unfortunately we lack the time to implement some the asked for features such as image input.
 
+Bertil: One issue that arose (that code review of course could not catch) was running the code on different platforms. One feature that was implemented was a GUI based translator. This was tested on one linux distribution but the dependencies required did not work on my machine (too old distro, ubuntu 14.04 as suggested in summer school for using ROS). For a "true" project/product, it must be decided on which platforms the code must be tested and run. Now it was solved by only providing the command line version if the dependencies are not available.
+I believe the code is well structured but it lacks a coding convention on parameter names. Now we have the usual mixture between the two naming conventions exemplified by PigLatinTranslator and translate_word.  
+
 # Iteration 4
 
 Travis integration was not easy, but not completely trivial due to travis running some really old machines (ubuntu 12.04) while our project uses modern c++.
